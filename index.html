@@ -23,8 +23,15 @@
     line-height: 1.65;
   }
   main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+  a { color: var(--link); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--link) 35%, transparent); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--link); }
+  nav a, .links a { text-decoration: none; }
+  nav a:hover, .links a:hover { text-decoration: underline; }
+  ul.papers { list-style: none; padding-left: 0; }
+  ul.papers li { margin: 0 0 1.1rem; }
+  .ptitle { font-weight: 600; }
+  .meta { color: var(--muted); }
+  .plinks a { margin-right: 0.4rem; white-space: nowrap; }
   h1 { font-size: 2rem; margin: 0 0 0.25rem; letter-spacing: -0.01em; }
   .position { font-size: 1.1rem; margin: 0; }
   .contact { color: var(--muted); margin: 0.25rem 0 0.75rem; }
@@ -34,7 +41,7 @@
   h2 { font-size: 1.35rem; margin: 2.75rem 0 0.75rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--rule); }
   h3 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; color: var(--muted); }
   ul { padding-left: 1.2rem; margin: 0.25rem 0; }
-  li { margin: 0.45rem 0; }
+  li { margin: 0.55rem 0; }
   .note { color: var(--muted); }
   table.cv { border-collapse: collapse; width: 100%; }
   table.cv td { vertical-align: top; padding: 0.35rem 0; }
@@ -81,34 +88,34 @@
   <h2>Papers</h2>
 
   <h3>Submitted</h3>
-  <ul>
-    <li>Yamana, K., Identifying distributions from the MMSE in Gaussian noise: bounded delay for three classical families and unbounded delay for compound Poisson laws, Zenodo preprint, 2026. <a href="https://doi.org/10.5281/zenodo.24962788">doi:10.5281/zenodo.24962788</a></li>
+  <ul class="papers">
+    <li><span class="ptitle">Identifying distributions from the MMSE in Gaussian noise: bounded delay for three classical families and unbounded delay for compound Poisson laws</span><br><span class="meta">K. Yamana. Zenodo preprint, 2026.</span> <span class="plinks"><a href="https://doi.org/10.5281/zenodo.24962788">[DOI]</a></span></li>
   </ul>
 
   <h3>Published</h3>
-  <ul>
-    <li>Yamana, K., Monte Carlo evidence on the estimation method for industry dynamics, Journal of Econometric Methods 9(1), 1–12, 2020. <a href="https://doi.org/10.1515/jem-2018-0010">doi:10.1515/jem-2018-0010</a> (<a href="http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2610451">SSRN working paper</a>)</li>
-    <li>Yamana, K., M. Nirei and S. Sarker, Time-varying employment risks, consumption composition, and fiscal policy, Economics Bulletin 36(2), 802–812, 2016. <a href="http://www.accessecon.com/Pubs/EB/2016/Volume36/EB-16-V36-I2-P79.pdf">PDF</a> (UTokyo Price Project Working Paper Series 53, 2014)</li>
+  <ul class="papers">
+    <li><span class="ptitle">Monte Carlo evidence on the estimation method for industry dynamics</span><br><span class="meta">K. Yamana. Journal of Econometric Methods 9(1), 1–12, 2020.</span> <span class="plinks"><a href="https://doi.org/10.1515/jem-2018-0010">[DOI]</a> <a href="http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2610451">[SSRN]</a></span></li>
+    <li><span class="ptitle">Time-varying employment risks, consumption composition, and fiscal policy</span><br><span class="meta">K. Yamana, M. Nirei and S. Sarker. Economics Bulletin 36(2), 802–812, 2016. Earlier version: UTokyo Price Project Working Paper Series 53, 2014.</span> <span class="plinks"><a href="http://www.accessecon.com/Pubs/EB/2016/Volume36/EB-16-V36-I2-P79.pdf">[PDF]</a></span></li>
   </ul>
 
   <h3>Working papers</h3>
-  <ul>
-    <li>Li, W., M. Nirei and K. Yamana, Creative destruction in organizational capital: evidence from the online platform economy in Japan and the United States. <a href="http://www.iariw.org/copenhagen/yamana.pdf">IARIW</a></li>
-    <li>Li, W., M. Nirei and K. Yamana, Value of data: there’s no such thing as a free lunch in the digital economy. <a href="https://www.bea.gov/research/papers/2018/value-data-theres-no-such-thing-free-lunch-digital-economy">BEA</a>, <a href="http://www.sipotra.it/wp-content/uploads/2018/11/Value-of-Data-There%E2%80%99s-No-Such-Thing-As-A-Free-Lunch-in-the-Digital-Economy-%E2%80%93-Presentation.pdf">IMF slides</a></li>
-    <li>Aoki, S., M. Nirei and K. Yamana, Risk-taking, inequality and output in the long-run, BOJ Working Paper Series No. 18-E-4, 2018. <a href="http://www.boj.or.jp/en/research/wps_rev/wps_2018/data/wp18e04.pdf">PDF</a> (<a href="https://www.boj.or.jp/research/wps_rev/wps_2018/wp18e04.htm/">Japanese summary</a>)</li>
-    <li>Yamana, K., A structural estimation algorithm for heterogeneous agent macro models with micro data, SSRN Working Paper, 2019. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2824112">SSRN</a></li>
-    <li>Yamana, K., Structural household finance, PRI Discussion Paper Series No. 16A-07, 2016. <a href="http://www.mof.go.jp/pri/research/discussion_paper/ron279.pdf">PDF</a></li>
-    <li>Yamana, K., Estimation method for dynamic equilibrium models of heterogeneous firms, SSRN Working Paper, 2015.</li>
+  <ul class="papers">
+    <li><span class="ptitle">Creative destruction in organizational capital: evidence from the online platform economy in Japan and the United States</span><br><span class="meta">W. Li, M. Nirei and K. Yamana.</span> <span class="plinks"><a href="http://www.iariw.org/copenhagen/yamana.pdf">[IARIW]</a></span></li>
+    <li><span class="ptitle">Value of data: there’s no such thing as a free lunch in the digital economy</span><br><span class="meta">W. Li, M. Nirei and K. Yamana.</span> <span class="plinks"><a href="https://www.bea.gov/research/papers/2018/value-data-theres-no-such-thing-free-lunch-digital-economy">[BEA]</a> <a href="http://www.sipotra.it/wp-content/uploads/2018/11/Value-of-Data-There%E2%80%99s-No-Such-Thing-As-A-Free-Lunch-in-the-Digital-Economy-%E2%80%93-Presentation.pdf">[IMF slides]</a></span></li>
+    <li><span class="ptitle">Risk-taking, inequality and output in the long-run</span><br><span class="meta">S. Aoki, M. Nirei and K. Yamana. BOJ Working Paper Series No. 18-E-4, 2018.</span> <span class="plinks"><a href="http://www.boj.or.jp/en/research/wps_rev/wps_2018/data/wp18e04.pdf">[PDF]</a> <a href="https://www.boj.or.jp/research/wps_rev/wps_2018/wp18e04.htm/">[Japanese summary]</a></span></li>
+    <li><span class="ptitle">A structural estimation algorithm for heterogeneous agent macro models with micro data</span><br><span class="meta">K. Yamana. SSRN Working Paper, 2019.</span> <span class="plinks"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2824112">[SSRN]</a></span></li>
+    <li><span class="ptitle">Structural household finance</span><br><span class="meta">K. Yamana. PRI Discussion Paper Series No. 16A-07, 2016.</span> <span class="plinks"><a href="http://www.mof.go.jp/pri/research/discussion_paper/ron279.pdf">[PDF]</a></span></li>
+    <li><span class="ptitle">Estimation method for dynamic equilibrium models of heterogeneous firms</span><br><span class="meta">K. Yamana. SSRN Working Paper, 2015.</span></li>
   </ul>
 
   <h3>Misc</h3>
-  <ul>
-    <li>Yamana, K., Sparse cumulant sequences, ridge functions and gap power series, Zenodo preprint, 2026. <a href="https://doi.org/10.5281/zenodo.24971857">doi:10.5281/zenodo.24971857</a> <span class="note">The current version notes that the main results were obtained earlier by A. E. Fryntov (1988).</span></li>
-    <li>Yamana, K., Empirical studies of the digital economy: survey, <a href="https://www.jstat.or.jp/content/%E6%9C%88%E5%88%8A%E8%AA%8C%E3%80%8E%E7%B5%B1%E8%A8%88%E3%80%8F/">Statistics</a> (in Japanese), Nov 2018. <a href="https://www.jstat.or.jp/content/wp-content/uploads/2018/10/%E7%9B%AE%E6%AC%A12018%E5%B9%B411%E6%9C%88%E5%8F%B7.pdf">Contents</a></li>
-    <li>Yamana, K. et al., Airbnb in Japan, The Studies in Economics and Trade (in Japanese), Mar 2018. <a href="https://ci.nii.ac.jp/naid/120006493073">CiNii</a></li>
-    <li>Yamana, K., What is evidence-based policy making?, Finance (in Japanese), Aug 2017. <a href="http://www.mof.go.jp/pri/research/special_report/f01_2017_08.pdf">PDF</a></li>
-    <li>Yamana, K. and M. Nirei, A quantitative study on the sharing economy, Bulletin report (in Japanese), Mar 2017. <a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_report08.pdf">PDF</a> (<a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_mokuji.htm#08">summary</a>, <a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_mokuji.htm">workshop</a>)</li>
-    <li>Yamana, K., Recent trends: asset pricing, Finance (in Japanese), Feb 2016. <a href="https://www.mof.go.jp/pri/research/special_report/f01_2016_02.pdf">PDF</a></li>
+  <ul class="papers">
+    <li><span class="ptitle">Sparse cumulant sequences, ridge functions and gap power series</span><br><span class="meta">K. Yamana. Zenodo preprint, 2026.</span> <span class="plinks"><a href="https://doi.org/10.5281/zenodo.24971857">[DOI]</a></span><br><span class="note">The current version notes that the main results were obtained earlier by A. E. Fryntov (1988).</span></li>
+    <li><span class="ptitle">Empirical studies of the digital economy: survey</span><br><span class="meta">K. Yamana. Statistics (in Japanese), Nov 2018.</span> <span class="plinks"><a href="https://www.jstat.or.jp/content/wp-content/uploads/2018/10/%E7%9B%AE%E6%AC%A12018%E5%B9%B411%E6%9C%88%E5%8F%B7.pdf">[Contents]</a> <a href="https://www.jstat.or.jp/content/%E6%9C%88%E5%88%8A%E8%AA%8C%E3%80%8E%E7%B5%B1%E8%A8%88%E3%80%8F/">[Journal]</a></span></li>
+    <li><span class="ptitle">Airbnb in Japan</span><br><span class="meta">K. Yamana et al. The Studies in Economics and Trade (in Japanese), Mar 2018.</span> <span class="plinks"><a href="https://ci.nii.ac.jp/naid/120006493073">[CiNii]</a></span></li>
+    <li><span class="ptitle">What is evidence-based policy making?</span><br><span class="meta">K. Yamana. Finance (in Japanese), Aug 2017.</span> <span class="plinks"><a href="http://www.mof.go.jp/pri/research/special_report/f01_2017_08.pdf">[PDF]</a></span></li>
+    <li><span class="ptitle">A quantitative study on the sharing economy</span><br><span class="meta">K. Yamana and M. Nirei. Bulletin report (in Japanese), Mar 2017.</span> <span class="plinks"><a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_report08.pdf">[PDF]</a> <a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_mokuji.htm#08">[Summary]</a> <a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_mokuji.htm">[Workshop]</a></span></li>
+    <li><span class="ptitle">Recent trends: asset pricing</span><br><span class="meta">K. Yamana. Finance (in Japanese), Feb 2016.</span> <span class="plinks"><a href="https://www.mof.go.jp/pri/research/special_report/f01_2016_02.pdf">[PDF]</a></span></li>
   </ul>
 </section>
 
