@@ -46,6 +46,14 @@
   table.cv { border-collapse: collapse; width: 100%; }
   table.cv td { vertical-align: top; padding: 0.35rem 0; }
   table.cv td.when { width: 9.5rem; color: var(--muted); white-space: nowrap; padding-right: 1rem; }
+  .cv .role { display: block; }
+  .cv .nw { white-space: nowrap; }
+  @media (max-width: 600px) {
+    table.cv, table.cv tbody, table.cv tr, table.cv td { display: block; width: auto; }
+    table.cv tr { padding: 0.45rem 0; }
+    table.cv td { padding: 0; }
+    table.cv td.when { font-size: 0.9rem; padding: 0 0 0.1rem; }
+  }
   footer { margin-top: 3.5rem; color: var(--muted); font-size: 0.95rem; }
 </style>
 </head>
@@ -123,10 +131,10 @@
   <h2>Experience</h2>
   <table class="cv">
     <tr><td class="when">2026.6 –</td><td>Project Manager, Sakana AI</td></tr>
-    <tr><td class="when">2022.7 – 2026.5</td><td>Deloitte<br>
-      Senior Specialist Lead (Senior Manager), 2025.8 – 2026.5<br>
-      Specialist Lead (Manager), 2023.8 – 2025.7<br>
-      Specialist Senior (Senior Consultant), Emerging tech R&amp;D, 2022.7 – 2023.7</td></tr>
+    <tr><td class="when">2022.7 – 2026.5</td><td>Deloitte
+      <span class="role">Senior Specialist Lead (Senior Manager), <span class="nw">2025.8 – 2026.5</span></span>
+      <span class="role">Specialist Lead (Manager), <span class="nw">2023.8 – 2025.7</span></span>
+      <span class="role">Specialist Senior (Senior Consultant), Emerging tech R&amp;D, <span class="nw">2022.7 – 2023.7</span></span></td></tr>
     <tr><td class="when">2020.4 – 2022.6</td><td>Research Economist / Buyside Economist / Data Scientist, JA Kyosai Research Institute</td></tr>
     <tr><td class="when">2020.4 – 2022.3</td><td>Project Researcher, The University of Tokyo</td></tr>
     <tr><td class="when">2019.4 – 2020.3</td><td>Part-time Lecturer, The University of Tokyo</td></tr>
