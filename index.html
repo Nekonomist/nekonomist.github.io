@@ -1,178 +1,167 @@
-<!DOCTYPE HTML>
-<html lang="en-us">
-
-	<head>
-	<meta charset="utf-8" />
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<meta name="description" content="Nekonomist">
-	<meta name="author" content="Kazufumi Yamana">
-	<meta name="generator" content="Hugo 0.54.0" />
-	<title>Nyanyanya</title>
-	<!-- Stylesheets -->
-	
-	<link rel="stylesheet" href="http://nekonomist.github.io/css/main.css"/>
-	
-	
-
-	
-
-	<!-- Custom Fonts -->
-	<link href="http://nekonomist.github.io/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-
-	
-	<link rel="shortcut icon" type="image/x-icon" href="http://nekonomist.github.io/favicon.ico">
-	<link rel="icon" type="image/x-icon" href="http://nekonomist.github.io/favicon.ico">
-	
-
-	<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-	<!--[if lt IE 9]>
-	<script src="js/ie/html5shiv.js"></script>
-	<script src="js/ie/html5shiv.jsrespond.min.js"></script>
-	<![endif]-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kazufumi Yamana</title>
+<meta name="description" content="Kazufumi Yamana, Ph.D. (Economics). Project Manager at Sakana AI. Probability, computational statistics, computational economics.">
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #59636e;
+    --rule: #d8dee4;
+    --link: #0b5cad;
+    --bg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #e6edf3; --muted: #9da7b3; --rule: #30363d; --link: #6cb6ff; --bg: #0d1117; }
+  }
+  html { font-size: 17px; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans JP", sans-serif;
+    line-height: 1.65;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { font-size: 2rem; margin: 0 0 0.25rem; letter-spacing: -0.01em; }
+  .position { font-size: 1.1rem; margin: 0; }
+  .contact { color: var(--muted); margin: 0.25rem 0 0.75rem; }
+  .links a { margin-right: 1rem; white-space: nowrap; }
+  nav { margin: 2rem 0 0; padding: 0.75rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  nav a { margin-right: 1.25rem; }
+  h2 { font-size: 1.35rem; margin: 2.75rem 0 0.75rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--rule); }
+  h3 { font-size: 1.05rem; margin: 1.5rem 0 0.5rem; color: var(--muted); }
+  ul { padding-left: 1.2rem; margin: 0.25rem 0; }
+  li { margin: 0.45rem 0; }
+  .note { color: var(--muted); }
+  table.cv { border-collapse: collapse; width: 100%; }
+  table.cv td { vertical-align: top; padding: 0.35rem 0; }
+  table.cv td.when { width: 9.5rem; color: var(--muted); white-space: nowrap; padding-right: 1rem; }
+  footer { margin-top: 3.5rem; color: var(--muted); font-size: 0.95rem; }
+</style>
 </head>
-	<body>
+<body>
+<main>
 
-	<!-- Wrapper -->
-		<div id="wrapper">
+<header>
+  <h1>Kazufumi Yamana</h1>
+  <p class="position">Ph.D. (Economics) · Project Manager, Sakana AI, Tokyo</p>
+  <p class="contact">kz.yamana atmark gmail.com</p>
+  <p class="links">
+    <a href="https://scholar.google.co.jp/citations?user=VrN9gVMAAAAJ&amp;hl=en">Google Scholar</a>
+    <a href="https://researchmap.jp/nekonomist">researchmap</a>
+    <a href="https://www.linkedin.com/in/nekonomist/">LinkedIn</a>
+    <a href="https://ideas.repec.org/f/pya515.html">IDEAS/RePEc</a>
+    <a href="http://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2139047">SSRN</a>
+    <a href="https://github.com/Nekonomist">GitHub</a>
+  </p>
+</header>
 
-			<!-- Header -->
-    <header id="header" class="alt">
-        <a href="http://nekonomist.github.io/" class="logo"><strong>Forty</strong> <span>By HTML5 Up</span></a>
-        <nav>
-            <a href="#menu">Carte</a>
-        </nav>
-    </header>
+<nav>
+  <a href="#research">Research</a>
+  <a href="#papers">Papers</a>
+  <a href="#experience">Experience</a>
+  <a href="#talks">Talks</a>
+  <a href="#teaching">Teaching</a>
+</nav>
 
-<!-- Menu -->
-    <nav id="menu">
-        <ul class="links">
-            
-                <li><a href="http://nekonomist.github.io/">Home</a></li>
-            
-                <li><a href="http://nekonomist.github.io/about">ABOUT</a></li>
-            
-                <li><a href="http://nekonomist.github.io/projects">PROJECTS</a></li>
-            
-                <li><a href="http://nekonomist.github.io/talks">TALKS</a></li>
-            
+<section id="research">
+  <h2>Research interests</h2>
+  <ul>
+    <li>Probability: characteristic functions, identification of distributions from noisy observations</li>
+    <li>Computational statistics and machine learning</li>
+    <li>Computational economics</li>
+    <li>Macroeconomics</li>
+  </ul>
+</section>
 
-        </ul>
-        <ul class="actions vertical">
-            
-            
-        </ul>
-    </nav>
+<section id="papers">
+  <h2>Papers</h2>
 
-			<!-- Banner -->
-    <section id="banner" class="major">
-        <div class="inner">
-            <header class="major">
-                <h1>Hi, I&#39;m Kazufumi Yamana</h1>
-            </header>
-            <div class="content">
-                <p>I&#39;m interested in computational economics and statistics.</p>
-                <ul class="actions">
-                    <li><a href="#one" class="button next scrolly">Get Started</a></li>
-                </ul>
-            </div>
-        </div>
-    </section>
+  <h3>Submitted</h3>
+  <ul>
+    <li>Yamana, K., Identifying distributions from the MMSE in Gaussian noise: bounded delay for three classical families and unbounded delay for compound Poisson laws, Zenodo preprint, 2026. <a href="https://doi.org/10.5281/zenodo.24962788">doi:10.5281/zenodo.24962788</a></li>
+  </ul>
 
-		<!-- Main -->
-			<div id="main">
+  <h3>Published</h3>
+  <ul>
+    <li>Yamana, K., Monte Carlo evidence on the estimation method for industry dynamics, Journal of Econometric Methods 9(1), 1–12, 2020. <a href="https://doi.org/10.1515/jem-2018-0010">doi:10.1515/jem-2018-0010</a> (<a href="http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2610451">SSRN working paper</a>)</li>
+    <li>Yamana, K., M. Nirei and S. Sarker, Time-varying employment risks, consumption composition, and fiscal policy, Economics Bulletin 36(2), 802–812, 2016. <a href="http://www.accessecon.com/Pubs/EB/2016/Volume36/EB-16-V36-I2-P79.pdf">PDF</a> (UTokyo Price Project Working Paper Series 53, 2014)</li>
+  </ul>
 
-				
-					<!-- Header -->
-    <section id="one" class="tiles">
-        
-        <article>
-            <span class="image">
-                <img src="img/pic01.jpg" alt="" />
-            </span>
-            <header class="major">
-                <h3><a href="http://nekonomist.github.io/about" class="link">About</a></h3>
-                <p></p>
-            </header>
-        </article>
-        
-        <article>
-            <span class="image">
-                <img src="img/pic02.jpg" alt="" />
-            </span>
-            <header class="major">
-                <h3><a href="http://nekonomist.github.io/projects" class="link">Projects</a></h3>
-                <p></p>
-            </header>
-        </article>
-        
-        <article>
-            <span class="image">
-                <img src="img/talk.jpg" alt="" />
-            </span>
-            <header class="major">
-                <h3><a href="http://nekonomist.github.io/talks" class="link">Talks</a></h3>
-                <p></p>
-            </header>
-        </article>
-        
-        <article>
-            <span class="image">
-                <img src="img/pic03.jpg" alt="" />
-            </span>
-            <header class="major">
-                <h3><a href="http://nekonomist.github.io/" class="link">Contact</a></h3>
-                <p>kz.yamana atmark gmail.com</p>
-            </header>
-        </article>
-        
-    </section>
-				
+  <h3>Working papers</h3>
+  <ul>
+    <li>Li, W., M. Nirei and K. Yamana, Creative destruction in organizational capital: evidence from the online platform economy in Japan and the United States. <a href="http://www.iariw.org/copenhagen/yamana.pdf">IARIW</a></li>
+    <li>Li, W., M. Nirei and K. Yamana, Value of data: there’s no such thing as a free lunch in the digital economy. <a href="https://www.bea.gov/research/papers/2018/value-data-theres-no-such-thing-free-lunch-digital-economy">BEA</a>, <a href="http://www.sipotra.it/wp-content/uploads/2018/11/Value-of-Data-There%E2%80%99s-No-Such-Thing-As-A-Free-Lunch-in-the-Digital-Economy-%E2%80%93-Presentation.pdf">IMF slides</a></li>
+    <li>Aoki, S., M. Nirei and K. Yamana, Risk-taking, inequality and output in the long-run, BOJ Working Paper Series No. 18-E-4, 2018. <a href="http://www.boj.or.jp/en/research/wps_rev/wps_2018/data/wp18e04.pdf">PDF</a> (<a href="https://www.boj.or.jp/research/wps_rev/wps_2018/wp18e04.htm/">Japanese summary</a>)</li>
+    <li>Yamana, K., A structural estimation algorithm for heterogeneous agent macro models with micro data, SSRN Working Paper, 2019. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2824112">SSRN</a></li>
+    <li>Yamana, K., Structural household finance, PRI Discussion Paper Series No. 16A-07, 2016. <a href="http://www.mof.go.jp/pri/research/discussion_paper/ron279.pdf">PDF</a></li>
+    <li>Yamana, K., Estimation method for dynamic equilibrium models of heterogeneous firms, SSRN Working Paper, 2015.</li>
+  </ul>
 
-				
+  <h3>Misc</h3>
+  <ul>
+    <li>Yamana, K., Sparse cumulant sequences, ridge functions and gap power series, Zenodo preprint, 2026. <a href="https://doi.org/10.5281/zenodo.24971857">doi:10.5281/zenodo.24971857</a> <span class="note">The current version notes that the main results were obtained earlier by A. E. Fryntov (1988).</span></li>
+    <li>Yamana, K., Empirical studies of the digital economy: survey, <a href="https://www.jstat.or.jp/content/%E6%9C%88%E5%88%8A%E8%AA%8C%E3%80%8E%E7%B5%B1%E8%A8%88%E3%80%8F/">Statistics</a> (in Japanese), Nov 2018. <a href="https://www.jstat.or.jp/content/wp-content/uploads/2018/10/%E7%9B%AE%E6%AC%A12018%E5%B9%B411%E6%9C%88%E5%8F%B7.pdf">Contents</a></li>
+    <li>Yamana, K. et al., Airbnb in Japan, The Studies in Economics and Trade (in Japanese), Mar 2018. <a href="https://ci.nii.ac.jp/naid/120006493073">CiNii</a></li>
+    <li>Yamana, K., What is evidence-based policy making?, Finance (in Japanese), Aug 2017. <a href="http://www.mof.go.jp/pri/research/special_report/f01_2017_08.pdf">PDF</a></li>
+    <li>Yamana, K. and M. Nirei, A quantitative study on the sharing economy, Bulletin report (in Japanese), Mar 2017. <a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_report08.pdf">PDF</a> (<a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_mokuji.htm#08">summary</a>, <a href="https://www.mof.go.jp/pri/research/conference/00report/investment/inv_mokuji.htm">workshop</a>)</li>
+    <li>Yamana, K., Recent trends: asset pricing, Finance (in Japanese), Feb 2016. <a href="https://www.mof.go.jp/pri/research/special_report/f01_2016_02.pdf">PDF</a></li>
+  </ul>
+</section>
 
-			</div>
+<section id="experience">
+  <h2>Experience</h2>
+  <table class="cv">
+    <tr><td class="when">2026.6 –</td><td>Project Manager, Sakana AI</td></tr>
+    <tr><td class="when">2022.7 – 2026.5</td><td>Deloitte<br>
+      Senior Specialist Lead (Senior Manager), 2025.8 – 2026.5<br>
+      Specialist Lead (Manager), 2023.8 – 2025.7<br>
+      Specialist Senior (Senior Consultant), Emerging tech R&amp;D, 2022.7 – 2023.7</td></tr>
+    <tr><td class="when">2020.4 – 2022.6</td><td>Research Economist / Buyside Economist / Data Scientist, JA Kyosai Research Institute</td></tr>
+    <tr><td class="when">2020.4 – 2022.3</td><td>Project Researcher, The University of Tokyo</td></tr>
+    <tr><td class="when">2019.4 – 2020.3</td><td>Part-time Lecturer, The University of Tokyo</td></tr>
+    <tr><td class="when">2017.4 – 2020.3</td><td>Assistant Professor, Faculty of Economics, Kanagawa University</td></tr>
+    <tr><td class="when">2017.4 –</td><td>Visiting Researcher, Policy Research Institute, Ministry of Finance, Japan</td></tr>
+    <tr><td class="when">2016.4 – 2018.3</td><td>Part-time Lecturer, Chiba University</td></tr>
+    <tr><td class="when">2016.4 – 2017.3</td><td>Part-time Lecturer, Tokyo Institute of Technology</td></tr>
+    <tr><td class="when">2015.4 – 2017.3</td><td>Research Economist, Policy Research Institute, Ministry of Finance, Japan</td></tr>
+  </table>
+</section>
 
-		<!-- Contact -->
-			
+<section id="talks">
+  <h2>Talks</h2>
+  <h3>Conferences</h3>
+  <ul>
+    <li>2019: <a href="https://www.aeaweb.org/conference/">AEA</a> (Jan)</li>
+    <li>2018: <a href="https://www.imf.org/en/News/Seminars/Conferences/2018/04/06/6th-statistics-forum">IMF Statistical Forum</a> (Nov), <a href="http://www.oecd.org/site/stipatents/">IPSDM</a> (Oct), <a href="http://www.iises.net/current-conferences/economic/10th-economics-finance-conference-rome">IISES</a> (Sep), <a href="https://www.dst.dk/da/Sites/iariw">IARIW</a> (Aug)</li>
+    <li>2017: <a href="https://editorialexpress.com/conference/CAED2017/program/CAED2017.html">CAED</a> (Sep), <a href="http://www.jeameetings.org/2017f/index.html">JEA</a> (Sep), <a href="https://hias.hit-u.ac.jp/indico/event/0/other-view?view=standard">KLEMS</a> (Jul), <a href="http://www.jss.gr.jp/convention/spring11/">JSS</a> (Mar), <a href="https://www.aeaweb.org/conference/2017/preliminary/1818?page=3&amp;per-page=50">ASSA</a> (Jan)</li>
+    <li>2016: JEA (Jun), JSS (Mar)</li>
+    <li>2015: JEA (May)</li>
+    <li>2014: JEA (Oct), <a href="http://www.econ.hit-u.ac.jp/~koho/english/events/conference20140315-16_program.html">Hitotsubashi University</a> (Mar)</li>
+  </ul>
+  <h3>Others</h3>
+  <ul>
+    <li>2016: <a href="http://www.mof.go.jp/pri/research/conference/investment.htm">MOF</a> (Nov), <a href="http://www.kengonutahara.com/dsge-workshop">DSGE Workshop</a> (Jul), JCER (Jan), Kyoto University (Jan)</li>
+    <li>2014: <a href="http://www.int.otaru-uc.ac.jp/swet/past/swet2014/day6">SWET</a> (Aug)</li>
+  </ul>
+</section>
 
-		<!-- Footer -->
-			
-				<!-- Footer -->
-    <footer id="footer">
-        <div class="inner">
-            <ul class="icons">
-                
-            </ul>
-            <ul class="copyright">
-                <li>&copy; Kazufumi Yamana</li>
-                
-            </ul>
-        </div>
-    </footer>
+<section id="teaching">
+  <h2>Teaching</h2>
+  <ul>
+    <li>Kanagawa University: Macroeconomics (2017–2019), Microeconomics (2017–2019), Economic data processing (2015)</li>
+    <li>The University of Tokyo (GraSPP): Principles of Macroeconomics (2019)</li>
+    <li>Ministry of Finance: Introduction to statistics (2017–2019), Applied econometrics (2018, 2019), Statistics (2016, 2018), Time series econometrics (2015–2017)</li>
+    <li>Tokyo Institute of Technology: Economics A (2016)</li>
+    <li>Chiba University: Economic statistics (2016, 2017)</li>
+  </ul>
+</section>
 
-			
+<footer>© Kazufumi Yamana</footer>
 
-		</div>
-
-	<!-- Scripts -->
-		<!-- Scripts -->
-    <!-- jQuery -->
-    <script src="http://nekonomist.github.io/js/jquery.min.js"></script>
-    <script src="http://nekonomist.github.io/js/jquery.scrolly.min.js"></script>
-    <script src="http://nekonomist.github.io/js/jquery.scrollex.min.js"></script>
-    <script src="http://nekonomist.github.io/js/skel.min.js"></script>
-    <script src="http://nekonomist.github.io/js/util.js"></script>
-
-    
-
-    <!-- Main JS -->
-    <script src="http://nekonomist.github.io/js/main.js"></script>
-
-    
-
-    
-
-	</body>
+</main>
+</body>
 </html>
